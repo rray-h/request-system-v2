@@ -24,16 +24,8 @@
         $_SESSION["output_wrong"] = $errors;
     }
     else{
-        $_SESSION["output_correct"] = "
-            <p>Здравствуйте, $name</p>
-            <p>Ваша заявка типа: $request_type</p>
-            <p>Ваше сообщение: $message</p>
-            <p>Мы ответим на ваш e-mail: $email</p>
-        ";
+        $_SESSION["output_correct"] = ["name"=>$name, "email"=>$email, "request_type"=>$request_type, "message"=>$message];
     }
-
-
-
     
     header("Location: ../index.php");
     exit;

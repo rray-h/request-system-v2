@@ -4,7 +4,7 @@
     $correct = $_SESSION["output_correct"];
 
     unset($_SESSION['output_wrong']);
-    unset($_SESSION['output_correct']);
+    
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -19,10 +19,8 @@
     <div class="container">
 
         <div class="header">
-            <ul>
-                <li><a href="">Подать заявку</a></li>
-                <li><a href="">Список заявок</a></li>
-            </ul>
+            <a href="index.php">Подать заявку</a>
+            <a href="php/list.php">Список заявок</a>
         </div>
         <div class="main">
 
@@ -51,7 +49,11 @@
                                 echo '<p class="error">' . htmlspecialchars($error) . '</p>';
                             }
                         } elseif (isset($correct) && !empty($correct)) {
-                            echo '<div class="success">' . $correct . '</div>';
+                            echo "<p>Здравствуйте" . $correct['name'] . "</p>";
+                            echo "<p>Вы создали заявку типа:" . $correct['request_type'] . "</p>";
+                            echo "<p>Ваше сообщение:" . $correct['message'] . "</p>";
+                            echo "<p>Мы ответив вам на ваш e-mail:" . $correct['email'] . "</p>";
+                            
                         }
                         
                     

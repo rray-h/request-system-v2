@@ -15,6 +15,28 @@ body{
     align-items: center;
 }
 
+.hedaer ul{
+    display: flex;
+    flex-direction: row;
+}
+
+.header a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.header a:hover{
+    text-decoration: underline;
+}
+
+.list{
+    padding: 15px;
+    font-size: 20px;
+    border: 1px solid #F7F7F7;
+    background-color: #F7F7F7;
+    border-radius: 15px;
+}
+
 .request__form{
     display: flex;
     justify-content: center;
